@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="src/image/Ícone.png">
+
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <section class="header">
+        <nav>
+            <a href="index.html">
+                <img src="./src/image/Logo Branca.png" alt="Logo do site">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>    
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="projetos.html" class="active">Projetos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <div class="text-box">
+            <h1>Nossos Projetos</h1>
+            <p>Explore em detalhes os projetos que marcaram a trajetória da Vértice Construtora.<br>
+               Cada obra representa nosso compromisso com qualidade, inovação e satisfação do cliente.</p>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="projects">
+        <h1>Portfólio de Obras</h1>
+        <p>Selecionamos algumas construções e reformas realizadas pela Vértice Construtora, mostrando nossa versatilidade em diferentes áreas da construção civil.</p>
+
+        <div class="row">
+            <div class="project-col">
+                <img src="src/image/ResidenciaModerna.jpeg" alt="Residência Moderna">
+                <div class="layer">
+                    <h3>Residência Moderna</h3>
+                </div>
+                <p>Projeto arquitetônico inovador que une conforto, design minimalista e sustentabilidade.</p>
+            </div>
+            <div class="project-col">
+                <img src="src/image/EdificioComercial.jpeg" alt="Edifício Comercial">
+                <div class="layer">
+                    <h3>Edifício Comercial</h3>
+                </div>
+                <p>Um espaço empresarial moderno, pensado para proporcionar funcionalidade e impacto visual.</p>
+            </div>
+            <div class="project-col">
+                <img src="src/image/CondomínioResidencial.jpeg" alt="Condomínio Residencial">
+                <div class="layer">
+                    <h3>Condomínio Residencial</h3>
+                </div>
+                <p>Complexo habitacional completo, com infraestrutura de lazer, segurança e convivência.</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="project-col">
+                <img src="src/image/RestauranteContemporaneo.jpeg" alt="Restaurante Contemporâneo">
+                <div class="layer">
+                    <h3>Restaurante Contemporâneo</h3>
+                </div>
+                <p>Espaço gastronômico sofisticado, com ambientes integrados e decoração exclusiva.</p>
+            </div>
+            <div class="project-col">
+                <img src="src/image/CadadePraia.jpeg" alt="Casa de Praia">
+                <div class="layer">
+                    <h3>Casa de Praia</h3>
+                </div>
+                <p>Residência de alto padrão à beira-mar, projetada para integração com a natureza.</p>
+            </div>
+            <div class="project-col">
+                <img src="src/image/EscritorioCorporativo.jpeg" alt="Escritório Corporativo">
+                <div class="layer">
+                    <h3>Escritório Corporativo</h3>
+                </div>
+                <p>Ambiente de trabalho moderno, com espaços colaborativos e tecnologia de ponta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <section class="footer">
+        <h4>Vértice Construtora</h4>
+        <p>Construindo o futuro com qualidade, inovação e comprometimento.</p>
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <p>© 2025 Vértice Construtora. Todos os direitos reservados.</p>
+    </section>
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+    <script src="https://kit.fontawesome.com/0c249a0233.js" crossorigin="anonymous"></script>
+</body>
+</html>
